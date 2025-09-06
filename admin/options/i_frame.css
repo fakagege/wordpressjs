@@ -1,4 +1,4 @@
-.ifalse {
+.ifafa {
   background: #f0f0f1;
   width: calc(100% - 20px);
   height: calc(100vh - 120px);
@@ -9,21 +9,21 @@
   justify-content: center;
 }
 /* logo */
-.ifalse-logo .box {
+.ifafa-logo .box {
     width: 165px;
     position: relative;
     display: flex;
     justify-content: center;
     flex-direction: column;
 }
-.ifalse-logo .box .title {
+.ifafa-logo .box .title {
     width: 100%;
     position: relative;
     display: flex;
     align-items: center;
     height: 50px;
 }
-.ifalse-logo .box .title .block {
+.ifafa-logo .box .title .block {
     width: 0%;
     height: inherit;
     background-color: #8183ff;
@@ -32,7 +32,7 @@
     animation: mainBlock 1s cubic-bezier(0.74, 0.06, 0.4, 0.92) forwards;
     display: flex;
 }
-.ifalse-logo .box .title h1 {
+.ifafa-logo .box .title h1 {
     font-family: "Poppins";
     color: #333;
     font-size: 32px;
@@ -45,7 +45,7 @@
     align-items: baseline;
     position: relative;
 }
-.ifalse-logo .box .title h1 span {
+.ifafa-logo .box .title h1 span {
     width: 0px;
     height: 0px;
     -webkit-border-radius: 50%;
@@ -61,7 +61,7 @@
     bottom: 13px;
     right: -12px;
 }
-.ifalse-logo .box .role {
+.ifafa-logo .box .role {
     width: 100%;
     position: relative;
     display: flex;
@@ -69,7 +69,7 @@
     height: 30px;
     margin-top: -10px;
 }
-.ifalse-logo .box .role .block {
+.ifafa-logo .box .role .block {
     width: 0%;
     height: inherit;
     background-color: #58b3f5;
@@ -78,7 +78,7 @@
     animation-delay: 1.2s;
     display: flex;
 }
-.ifalse-logo .box .role p {
+.ifafa-logo .box .role p {
     animation: secFadeIn .8s forwards;
     animation-delay: 2s;
     opacity: 0;
@@ -200,30 +200,30 @@
 }
 
 /* content */
-.ifalse-text {
+.ifafa-text {
   width: 165px;
 }
-.ifalse-text div {
+.ifafa-text div {
   margin-top: 15px;
 }
-.ifalse-text div:last-child {
+.ifafa-text div:last-child {
   color: #999;
 }
-.ifalse-text div span {
+.ifafa-text div span {
   cursor: default;
   margin: 0 3px;
 }
-.ifalse-text a {
+.ifafa-text a {
   color: #999;
   color: #8183ff;
   text-decoration: none;
   line-height: 1.8;
 }
-.ifalse-text a:hover {
+.ifafa-text a:hover {
   text-decoration: underline;
   opacity: 1;
 }
-.ifalse-text .start a {
+.ifafa-text .start a {
   display: block;
   text-align: center;
   padding: 6px 20px;
@@ -236,17 +236,17 @@
   font-size: 14px;
   transition: all .3s;
 }
-.ifalse-text div a:hover {
+.ifafa-text div a:hover {
   opacity: .8;
 }
-.ifalse-text .start a:active,
-.ifalse-text .start a:focus {
+.ifafa-text .start a:active,
+.ifafa-text .start a:focus {
   box-shadow: none;
   border: 0;
   outline: 0;
 }
 @media screen and (max-width: 782) {
-  .ifalse {
+  .ifafa {
     width: calc(100% - 10px);
     margin-top: 10px;
   }
